@@ -1,6 +1,6 @@
 # Lines in Common
 
-Maps of how words, stories and ideas pass between authors and across centuries.
+Maps of how words pass among authors across time. Built from public-domain sources.
 
 This is a plain static site. There is no server code or database.
 
