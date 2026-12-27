@@ -22,7 +22,6 @@ Please link to the site.
 ## What is not claimed
 
 - No rights are claimed in the old texts. They are in the public domain in the United States unless the credits page says otherwise. Some may still be protected in other countries.
-- Excerpts from Ovid, translated by Brookes More, come from the Perseus Digital Library under CC BY-SA 4.0.
 - The words of Handel's Messiah were taken from Nicolas Sceaux's score on the Mutopia Project under CC BY 4.0.
 - The poem collection is based on Iambler by Meldjoy AI LLC, CC BY-SA 4.0.
 - Much of the code and wording was made with AI help. Where the law gives no copyright in such work, none is claimed.
